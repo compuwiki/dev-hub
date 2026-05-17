@@ -1,0 +1,52 @@
+# ─── Practice & Notes: private by default, opt-in to share ──────────────────
+# practice/ and notes/ act as templates: the index + _template.md are tracked,
+# everything else is local. To publish a piece of work, drop it into the
+# matching `shared/` subfolder — that subfolder IS tracked.
+#
+# Pattern:
+#   practice/_template.md      ← scaffold to copy when starting a problem
+#   practice/index.md          ← problem bank + tracker
+#   practice/shared/           ← things you DO want in git
+#   practice/<anything-else>   ← personal, gitignored
+#
+# Same layout for notes/.
+
+practice/*
+!practice/index.md
+!practice/_template.md
+!practice/shared/
+
+notes/*
+!notes/index.md
+!notes/_template.md
+!notes/shared/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Common project artifacts (so a quick experiment doesn't pollute the repo)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+target/
+.ai/
+.cache/
+.claude/
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Secrets / env
+.env
+.env.*
+!.env.example
