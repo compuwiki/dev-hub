@@ -19,6 +19,7 @@ The point is **learning and practicing**, not building a public product.
 | Folder                               | Contents                                                                 |
 |--------------------------------------|--------------------------------------------------------------------------|
 | [cheatsheets/](cheatsheets/index.md) | Cheatsheets — see the index for the full table of contents.              |
+| [flashcards/](flashcards/)         | Spaced-repetition cards (Obsidian or VS Code).                           |
 | [resources/](resources/)             | Curated links: CS basics, web dev, programming languages, minimum stack. |
 | [notes/](notes/index.md)             | Personal notes — short, dated, your own words.                           |
 | [practice/](practice/index.md)       | Problem bank + tracking table.                                           |
