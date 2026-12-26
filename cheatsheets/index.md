@@ -6,6 +6,7 @@ Practical reference sheets — code-heavy, copy-paste-ready. Most are sourced fr
 
 | File                                                   | Language   |
 |--------------------------------------------------------|------------|
+| [programming/aspnet-core.md](programming/aspnet-core.md) | ASP.NET Core |
 | [programming/c.md](programming/c.md)                   | C          |
 | [programming/cs.md](programming/cs.md)                 | C#         |
 | [programming/go.md](programming/go.md)                 | Go         |
@@ -73,6 +74,7 @@ Practical reference sheets — code-heavy, copy-paste-ready. Most are sourced fr
 
 | File                                                         | Topic                                        |
 |--------------------------------------------------------------|----------------------------------------------|
+| [automation/azure-devops.md](automation/azure-devops.md)     | Azure DevOps — boards, repos, pipelines      |
 | [automation/cron.md](automation/cron.md)                     | cron — schedule syntax, crontab management   |
 | [automation/github-actions.md](automation/github-actions.md) | GitHub Actions — workflows, triggers, matrix |
 | [automation/make.md](automation/make.md)                     | make / Makefiles                             |
@@ -113,11 +115,11 @@ Annotated reference configs in each tool's native syntax — copy any block dire
 ```
 cheatsheets/
 ├── index.md
-├── automation/    cron · github-actions · make · systemd
+├── automation/    azure-devops · cron · github-actions · make · systemd
 ├── config/        .editorconfig · .gitconfig · docker-compose.yml · nginx.conf · ssh_config · tmux.conf
 ├── data/          csv · json · xml · yaml
 ├── markup/        html · latex · markdown
-├── programming/   c · cs · go · java · kotlin · lua · python · rust · swift · typescript
+├── programming/   aspnet-core · c · cs · go · java · kotlin · lua · python · rust · swift · typescript
 ├── protocols/     dns · http · ssh · tcp · tls
 ├── query/         graphql · jq · regex · sql
 ├── shell/         bash · powershell
