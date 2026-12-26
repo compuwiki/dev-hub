@@ -50,3 +50,6 @@ target/
 .env
 .env.*
 !.env.example
+
+# Obsidian vault settings and plugins (local)
+.obsidian/
