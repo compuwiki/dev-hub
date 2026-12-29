@@ -1,6 +1,6 @@
 # Flashcards
 
-Multiple-choice questions for the [LearnKit](https://github.com/ctrlaltwill/LearnKit) Obsidian plugin.
+Multiple-choice questions (question in Spanish, options in English) for the [LearnKit](https://github.com/ctrlaltwill/LearnKit) Obsidian plugin.
 
 ```text
 MCQ | Question |
