@@ -55,26 +55,32 @@ O | `git reset --hard` |
 O | `git rebase -i` and drop it |
 O | `git push --force` |
 
+^learnkit-317140497
 T | DevOps and Git |
 Q | What is continuous delivery? |
 A | Every change is ready to deploy, and a person decides |
 
+^learnkit-769299852
 T | DevOps and Git |
 Q | Why build once and deploy the same artifact? |
 A | What was tested is exactly what reaches production |
 
+^learnkit-465379583
 T | DevOps and Git |
 Q | Where should pipeline secrets never be? |
 A | In the YAML or the repository |
 
+^learnkit-124609570
 T | DevOps and Git |
 Q | What is a branch policy? |
 A | Rules to merge into a branch: reviewers, passing build, resolved comments |
 
+^learnkit-737946937
 T | DevOps and Git |
 Q | What does `git rebase` do? |
 A | Replays your commits on top of another base |
 
+^learnkit-964507218
 T | DevOps and Git |
 Q | Which command safely undoes a commit that is already shared? |
 A | `git revert` |

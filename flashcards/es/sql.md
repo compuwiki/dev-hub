@@ -38,22 +38,27 @@ O | Concatenando la entrada después de quitar las comillas |
 O | Ocultando los mensajes de error |
 O | Validando la entrada solo en el navegador |
 
+^learnkit-522925260
 T | SQL |
 Q | ¿Qué filtra `HAVING`? |
 A | Grupos, después de agrupar |
 
+^learnkit-612123175
 T | SQL |
 Q | ¿Qué devuelve un `LEFT JOIN`? |
 A | Todas las filas de la tabla izquierda, con NULL donde no hay coincidencia |
 
+^learnkit-627443201
 T | SQL |
 Q | ¿Qué coste tiene un índice? |
 A | Escrituras más lentas y más espacio |
 
+^learnkit-428821763
 T | SQL |
 Q | ¿Qué significa ACID? |
 A | Atomicidad, consistencia, aislamiento y durabilidad |
 
+^learnkit-678540176
 T | SQL |
 Q | ¿Cómo se evita la inyección SQL? |
 A | Con consultas parametrizadas |

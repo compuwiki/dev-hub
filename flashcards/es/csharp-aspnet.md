@@ -87,46 +87,57 @@ O | Porque las entidades no se pueden serializar a JSON |
 O | Para que las consultas sean transaccionales |
 O | Para que el cliente pueda cambiar el esquema |
 
+^learnkit-482304882
 T | C# y ASP.NET |
 Q | ¿Cuánto vive un servicio scoped? |
 A | Una instancia por petición |
 
+^learnkit-655748281
 T | C# y ASP.NET |
 Q | ¿Por qué un singleton no debe depender de un servicio scoped? |
 A | Porque retendría esa instancia durante toda la vida de la aplicación (captive dependency) |
 
+^learnkit-773809347
 T | C# y ASP.NET |
 Q | ¿Por qué importa el orden del middleware? |
 A | Cada componente envuelve al siguiente, así que el primero puede cambiar o cortar lo que viene después |
 
+^learnkit-366290127
 T | C# y ASP.NET |
 Q | ¿Qué aporta `async`/`await` a un servidor web? |
 A | El hilo queda libre mientras espera la E/S y puede atender otras peticiones |
 
+^learnkit-770119987
 T | C# y ASP.NET |
 Q | ¿Por qué evitar `.Result` y `.Wait()`? |
 A | Porque bloquean el hilo y pueden provocar un interbloqueo (deadlock) |
 
+^learnkit-817234298
 T | C# y ASP.NET |
 Q | ¿Dónde se ejecuta un filtro sobre un `IQueryable`? |
 A | En la base de datos, traducido a SQL |
 
+^learnkit-386644867
 T | C# y ASP.NET |
 Q | ¿Qué es el problema N+1 de consultas? |
 A | Una consulta para la lista y otra más por cada fila |
 
+^learnkit-495405965
 T | C# y ASP.NET |
 Q | ¿Cuándo usas `AsNoTracking()`? |
 A | En lecturas que no se van a guardar: menos memoria y más rapidez |
 
+^learnkit-913623940
 T | C# y ASP.NET |
 Q | ¿Qué significa el estado 403? |
 A | Autenticado, pero sin permiso |
 
+^learnkit-363353378
 T | C# y ASP.NET |
 Q | ¿Qué métodos HTTP son idempotentes? |
 A | GET, PUT y DELETE; también HEAD y OPTIONS |
 
+^learnkit-420821523
 T | C# y ASP.NET |
 Q | ¿Por qué devolver DTOs en lugar de entidades? |
 A | Para evitar el over-posting y la fuga de columnas, y mantener estable la API |

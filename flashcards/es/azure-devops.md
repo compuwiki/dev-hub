@@ -70,38 +70,47 @@ O | En los ajustes del repositorio |
 O | En la descripción de un variable group |
 O | En el agent pool |
 
+^learnkit-833644492
 T | Azure DevOps |
 Q | ¿Cuáles son los cinco servicios de Azure DevOps? |
 A | Boards, Repos, Pipelines, Artifacts y Test Plans |
 
+^learnkit-220112966
 T | Azure DevOps |
 Q | ¿Cuál es la jerarquía en Azure DevOps? |
 A | Organización, después proyecto y después repositorios, pipelines y boards |
 
+^learnkit-936777012
 T | Azure DevOps |
 Q | Stage, job y step: ¿cómo se relacionan? |
 A | Los stages son fases, cada job corre en un agente y los steps se ejecutan en orden dentro del job |
 
+^learnkit-305998420
 T | Azure DevOps |
 Q | ¿Qué es continuous deployment? |
 A | Cada cambio que pasa las pruebas se publica automáticamente |
 
+^learnkit-801878223
 T | Azure DevOps |
 Q | ¿Por qué compilar una vez y pasar un artefacto entre stages? |
 A | Para que los archivos probados sean los que se despliegan en todas partes |
 
+^learnkit-389146845
 T | Azure DevOps |
 Q | ¿Dónde viven los secretos de un pipeline? |
 A | En variables secretas o en Azure Key Vault |
 
+^learnkit-125209759
 T | Azure DevOps |
 Q | ¿Cómo exiges que la build pase en las pull requests de Azure Repos? |
 A | Con una branch policy de build validation |
 
+^learnkit-917889248
 T | Azure DevOps |
 Q | ¿Cómo se revierte una release? |
 A | Volviendo a desplegar el artefacto anterior, con los cambios de base de datos compatibles hacia atrás |
 
+^learnkit-400884934
 T | Azure DevOps |
 Q | ¿Dónde se configuran las aprobaciones antes de desplegar en producción? |
 A | En el environment al que apunta el deployment job |

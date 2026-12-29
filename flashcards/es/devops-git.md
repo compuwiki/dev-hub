@@ -55,26 +55,32 @@ O | `git reset --hard` |
 O | `git rebase -i` y descartarlo |
 O | `git push --force` |
 
+^learnkit-898430304
 T | DevOps y Git |
 Q | ¿Qué es continuous delivery? |
 A | Cada cambio queda listo para desplegar y una persona decide |
 
+^learnkit-873512527
 T | DevOps y Git |
 Q | ¿Por qué compilar una vez y desplegar el mismo artefacto? |
 A | Porque lo probado es exactamente lo que llega a producción |
 
+^learnkit-637786608
 T | DevOps y Git |
 Q | ¿Dónde no deben estar nunca los secretos de un pipeline? |
 A | En el YAML o en el repositorio |
 
+^learnkit-264186579
 T | DevOps y Git |
 Q | ¿Qué es una branch policy? |
 A | Reglas para fusionar en una rama: revisores, build en verde y comentarios resueltos |
 
+^learnkit-859667537
 T | DevOps y Git |
 Q | ¿Qué hace `git rebase`? |
 A | Reaplica tus commits sobre otra base |
 
+^learnkit-557691384
 T | DevOps y Git |
 Q | ¿Qué comando deshace con seguridad un commit ya compartido? |
 A | `git revert` |

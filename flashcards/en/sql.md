@@ -38,22 +38,27 @@ O | By concatenating input after removing quotes |
 O | By hiding the error messages |
 O | By validating input only in the browser |
 
+^learnkit-817735396
 T | SQL |
 Q | What does `HAVING` filter? |
 A | Groups, after grouping |
 
+^learnkit-532950382
 T | SQL |
 Q | What does a `LEFT JOIN` return? |
 A | Every row of the left table, with NULL where there is no match |
 
+^learnkit-865873833
 T | SQL |
 Q | What does an index cost? |
 A | Slower writes and more space |
 
+^learnkit-370367793
 T | SQL |
 Q | What does ACID mean? |
 A | Atomicity, consistency, isolation, durability |
 
+^learnkit-215313232
 T | SQL |
 Q | How do you prevent SQL injection? |
 A | With parameterized queries |
