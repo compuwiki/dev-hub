@@ -56,3 +56,6 @@ target/
 
 # True Recall (Obsidian): local review database
 .true-recall/
+
+# Review database of the True Recall plugin (local)
+.true-recall/
