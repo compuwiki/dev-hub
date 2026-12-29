@@ -37,3 +37,23 @@ A | Con consultas parametrizadas |
 O | Concatenando la entrada después de quitar las comillas |
 O | Ocultando los mensajes de error |
 O | Validando la entrada solo en el navegador |
+
+T | SQL |
+Q | ¿Qué filtra `HAVING`? |
+A | Grupos, después de agrupar |
+
+T | SQL |
+Q | ¿Qué devuelve un `LEFT JOIN`? |
+A | Todas las filas de la tabla izquierda, con NULL donde no hay coincidencia |
+
+T | SQL |
+Q | ¿Qué coste tiene un índice? |
+A | Escrituras más lentas y más espacio |
+
+T | SQL |
+Q | ¿Qué significa ACID? |
+A | Atomicidad, consistencia, aislamiento y durabilidad |
+
+T | SQL |
+Q | ¿Cómo se evita la inyección SQL? |
+A | Con consultas parametrizadas |

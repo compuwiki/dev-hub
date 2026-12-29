@@ -86,3 +86,47 @@ A | To avoid over-posting and leaked columns, and keep the API stable |
 O | Because entities cannot be serialized to JSON |
 O | To make the database queries transactional |
 O | So the client can change the schema |
+
+T | C# and ASP.NET |
+Q | How long does a scoped service live? |
+A | One instance per request |
+
+T | C# and ASP.NET |
+Q | Why must a singleton not depend on a scoped service? |
+A | It would keep that instance for the whole life of the app (captive dependency) |
+
+T | C# and ASP.NET |
+Q | Why is middleware order important? |
+A | Each component wraps the next, so what runs first can change or stop what follows |
+
+T | C# and ASP.NET |
+Q | What does `async`/`await` give a web server? |
+A | The thread is freed while waiting for I/O and can serve other requests |
+
+T | C# and ASP.NET |
+Q | Why avoid `.Result` and `.Wait()`? |
+A | They block the thread and can deadlock |
+
+T | C# and ASP.NET |
+Q | Where does a filter run on an `IQueryable`? |
+A | In the database, translated to SQL |
+
+T | C# and ASP.NET |
+Q | What is the N+1 query problem? |
+A | One query for a list plus one more per row |
+
+T | C# and ASP.NET |
+Q | When do you use `AsNoTracking()`? |
+A | For reads that will not be saved back: less memory and faster |
+
+T | C# and ASP.NET |
+Q | What does status 403 mean? |
+A | Authenticated but not allowed |
+
+T | C# and ASP.NET |
+Q | Which HTTP methods are idempotent? |
+A | GET, PUT and DELETE; also HEAD and OPTIONS |
+
+T | C# and ASP.NET |
+Q | Why return DTOs instead of entities? |
+A | To avoid over-posting and leaked columns, and keep the API stable |

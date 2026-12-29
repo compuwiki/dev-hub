@@ -54,3 +54,27 @@ A | `git revert` |
 O | `git reset --hard` |
 O | `git rebase -i` and drop it |
 O | `git push --force` |
+
+T | DevOps and Git |
+Q | What is continuous delivery? |
+A | Every change is ready to deploy, and a person decides |
+
+T | DevOps and Git |
+Q | Why build once and deploy the same artifact? |
+A | What was tested is exactly what reaches production |
+
+T | DevOps and Git |
+Q | Where should pipeline secrets never be? |
+A | In the YAML or the repository |
+
+T | DevOps and Git |
+Q | What is a branch policy? |
+A | Rules to merge into a branch: reviewers, passing build, resolved comments |
+
+T | DevOps and Git |
+Q | What does `git rebase` do? |
+A | Replays your commits on top of another base |
+
+T | DevOps and Git |
+Q | Which command safely undoes a commit that is already shared? |
+A | `git revert` |

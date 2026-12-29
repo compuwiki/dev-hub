@@ -69,3 +69,39 @@ A | On the environment that the deployment job targets |
 O | On the repository settings |
 O | In a variable group description |
 O | In the agent pool |
+
+T | Azure DevOps |
+Q | Which are the five Azure DevOps services? |
+A | Boards, Repos, Pipelines, Artifacts and Test Plans |
+
+T | Azure DevOps |
+Q | What is the hierarchy in Azure DevOps? |
+A | Organization, then project, then repositories, pipelines and boards |
+
+T | Azure DevOps |
+Q | Stage, job and step: how do they relate? |
+A | Stages are phases, each job runs on one agent, steps run in order inside a job |
+
+T | Azure DevOps |
+Q | What is continuous deployment? |
+A | Every green change is released automatically |
+
+T | Azure DevOps |
+Q | Why build once and pass an artifact between stages? |
+A | So the files that were tested are the ones deployed everywhere |
+
+T | Azure DevOps |
+Q | Where do pipeline secrets live? |
+A | In secret variables or Azure Key Vault |
+
+T | Azure DevOps |
+Q | How do you require a passing build on pull requests in Azure Repos? |
+A | With a build validation branch policy |
+
+T | Azure DevOps |
+Q | How do you roll back a release? |
+A | Redeploy the previous artifact, with database changes kept backward compatible |
+
+T | Azure DevOps |
+Q | Where do you set approvals before a production deploy? |
+A | On the environment that the deployment job targets |

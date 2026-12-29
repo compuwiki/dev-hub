@@ -37,3 +37,23 @@ A | With parameterized queries |
 O | By concatenating input after removing quotes |
 O | By hiding the error messages |
 O | By validating input only in the browser |
+
+T | SQL |
+Q | What does `HAVING` filter? |
+A | Groups, after grouping |
+
+T | SQL |
+Q | What does a `LEFT JOIN` return? |
+A | Every row of the left table, with NULL where there is no match |
+
+T | SQL |
+Q | What does an index cost? |
+A | Slower writes and more space |
+
+T | SQL |
+Q | What does ACID mean? |
+A | Atomicity, consistency, isolation, durability |
+
+T | SQL |
+Q | How do you prevent SQL injection? |
+A | With parameterized queries |

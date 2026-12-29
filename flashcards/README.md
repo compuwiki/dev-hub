@@ -1,11 +1,18 @@
 # Flashcards
 
-Multiple-choice questions in two separate decks with the same questions: `es/` (Spanish) and `en/` (English, to practise it) for the [LearnKit](https://github.com/ctrlaltwill/LearnKit) Obsidian plugin.
+Multiple-choice and open questions, in two separate decks with the same questions: `es/` (Spanish) and `en/` (English, to practise it) for the [LearnKit](https://github.com/ctrlaltwill/LearnKit) Obsidian plugin.
 
 ```text
 MCQ | Question |
 A | Correct answer |
 O | Wrong answer |
+```
+
+An open question (the same knowledge, recalled without options):
+
+```text
+Q | Question |
+A | Answer |
 ```
 
 Several `A |` lines make a question with more than one correct answer. Options are shuffled on review.
