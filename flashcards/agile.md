@@ -1,15 +1,18 @@
+^learnkit-241905129
 MCQ | ¿Qué es agile? |
-A | A set of values and principles: small increments, early feedback, adaptation |
-O | A project management method with fixed roles and events |
-O | A tool for tracking tasks on a board |
-O | A way of working without any planning or documentation |
+A | Un conjunto de valores y principios: entregas pequeñas, feedback temprano y adaptación |
+O | Un método de gestión de proyectos con roles y eventos fijos |
+O | Una herramienta para seguir tareas en un tablero |
+O | Una forma de trabajar sin planificación ni documentación |
 
+^learnkit-179728805
 MCQ | Scrum o Kanban: ¿cuál es la diferencia principal? |
-A | Scrum uses fixed sprints; Kanban limits work in progress in a continuous flow |
-O | Scrum has no backlog; Kanban requires one |
-O | Kanban uses fixed sprints; Scrum is a continuous flow |
-O | Scrum is for operations; Kanban is only for new products |
+A | Scrum usa sprints de duración fija; Kanban limita el trabajo en curso en un flujo continuo |
+O | Scrum no tiene backlog; Kanban lo exige |
+O | Kanban usa sprints fijos; Scrum es un flujo continuo |
+O | Scrum es para operaciones; Kanban solo para productos nuevos |
 
+^learnkit-431462992
 MCQ | ¿Cuáles son las responsabilidades (accountabilities) de Scrum? |
 A | Product Owner |
 A | Scrum Master |
@@ -17,16 +20,18 @@ A | Developers |
 O | Project Manager |
 O | Tech Lead |
 
+^learnkit-801063711
 MCQ | ¿Cuáles de estos son eventos de Scrum? |
 A | Sprint Planning |
 A | Daily Scrum |
 A | Sprint Review |
 A | Sprint Retrospective |
-O | Backlog freeze |
-O | Release sign-off |
+O | Congelación del backlog |
+O | Aprobación de la release |
 
+^learnkit-138667518
 MCQ | ¿Para qué sirve un límite WIP? |
-A | To finish before starting: it exposes bottlenecks and shortens cycle time |
-O | To cap the hours each person works in a day |
-O | To limit how many items the backlog can hold |
-O | To make sure everyone always has a task to start |
+A | Para terminar antes de empezar: saca a la luz los cuellos de botella y acorta el tiempo de ciclo |
+O | Para limitar las horas que trabaja cada persona al día |
+O | Para limitar cuántos elementos caben en el backlog |
+O | Para que todos tengan siempre una tarea que empezar |

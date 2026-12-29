@@ -1,29 +1,34 @@
+^learnkit-546760818
 MCQ | ¿Qué filtra `HAVING`? |
-A | Groups, after grouping |
-O | Rows, before grouping |
-O | Columns in the select list |
-O | Tables in a join |
+A | Grupos, después de agrupar |
+O | Filas, antes de agrupar |
+O | Columnas de la lista del SELECT |
+O | Tablas de un JOIN |
 
+^learnkit-112103459
 MCQ | ¿Qué devuelve un `LEFT JOIN`? |
-A | Every row of the left table, with NULL where there is no match |
-O | Only the rows that match in both tables |
-O | Every row of the right table |
-O | Every combination of rows from both tables |
+A | Todas las filas de la tabla izquierda, con NULL donde no hay coincidencia |
+O | Solo las filas que coinciden en ambas tablas |
+O | Todas las filas de la tabla derecha |
+O | Todas las combinaciones de filas de ambas tablas |
 
+^learnkit-998727983
 MCQ | ¿Qué coste tiene un índice? |
-A | Slower writes and more space |
-O | Slower reads and more space |
-O | Nothing: it only speeds things up |
-O | It locks the table for every read |
+A | Escrituras más lentas y más espacio |
+O | Lecturas más lentas y más espacio |
+O | Ninguno: solo acelera |
+O | Bloquea la tabla en cada lectura |
 
+^learnkit-160200727
 MCQ | ¿Qué significa ACID? |
-A | Atomicity, consistency, isolation, durability |
-O | Availability, consistency, integrity, durability |
-O | Atomicity, concurrency, indexing, distribution |
-O | Access, control, identity, data |
+A | Atomicidad, consistencia, aislamiento y durabilidad |
+O | Disponibilidad, consistencia, integridad y durabilidad |
+O | Atomicidad, concurrencia, indexación y distribución |
+O | Acceso, control, identidad y datos |
 
+^learnkit-501167493
 MCQ | ¿Cómo se evita la inyección SQL? |
-A | With parameterized queries |
-O | By concatenating input after removing quotes |
-O | By hiding the error messages |
-O | By validating input only in the browser |
+A | Con consultas parametrizadas |
+O | Concatenando la entrada después de quitar las comillas |
+O | Ocultando los mensajes de error |
+O | Validando la entrada solo en el navegador |

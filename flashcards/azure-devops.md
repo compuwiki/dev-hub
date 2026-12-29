@@ -1,53 +1,62 @@
+^learnkit-550981665
 MCQ | ¿Cuáles son los cinco servicios de Azure DevOps? |
-A | Boards, Repos, Pipelines, Artifacts and Test Plans |
-O | Boards, Repos, Actions, Packages and Wiki |
-O | Boards, Git, Jenkins, Artifacts and Monitor |
-O | Repos, Pipelines, Key Vault, App Service and Test Plans |
+A | Boards, Repos, Pipelines, Artifacts y Test Plans |
+O | Boards, Repos, Actions, Packages y Wiki |
+O | Boards, Git, Jenkins, Artifacts y Monitor |
+O | Repos, Pipelines, Key Vault, App Service y Test Plans |
 
+^learnkit-631124183
 MCQ | ¿Cuál es la jerarquía en Azure DevOps? |
-A | Organization, then project, then repositories, pipelines and boards |
-O | Project, then organization, then repositories |
-O | Subscription, then resource group, then repository |
-O | Repository, then project, then organization |
+A | Organización, después proyecto y después repositorios, pipelines y boards |
+O | Proyecto, después organización y después repositorios |
+O | Suscripción, después grupo de recursos y después repositorio |
+O | Repositorio, después proyecto y después organización |
 
+^learnkit-852133966
 MCQ | Stage, job y step: ¿cómo se relacionan? |
-A | Stages are phases, each job runs on one agent, steps run in order inside a job |
-O | Jobs contain stages, and each step runs on its own agent |
-O | Steps are phases, stages run on agents, jobs are commands |
-O | Each stage runs on one agent and its jobs share the disk |
+A | Los stages son fases, cada job corre en un agente y los steps se ejecutan en orden dentro del job |
+O | Los jobs contienen stages y cada step corre en su propio agente |
+O | Los steps son fases, los stages corren en agentes y los jobs son comandos |
+O | Cada stage corre en un agente y sus jobs comparten el disco |
 
+^learnkit-655618378
 MCQ | ¿Qué es continuous deployment? |
-A | Every green change is released automatically |
-O | Every change is built and tested, nothing more |
-O | Every change is ready to deploy, and a person decides when |
-O | The team deploys on a fixed weekly schedule |
+A | Cada cambio que pasa las pruebas se publica automáticamente |
+O | Cada cambio se compila y se prueba, nada más |
+O | Cada cambio queda listo para desplegar y una persona decide cuándo |
+O | El equipo despliega en un horario semanal fijo |
 
+^learnkit-964286539
 MCQ | ¿Por qué compilar una vez y pasar un artefacto entre stages? |
-A | So the files that were tested are the ones deployed everywhere |
-O | Because a pipeline can only run one build per day |
-O | So each environment can compile with its own code |
-O | To avoid needing tests in later stages |
+A | Para que los archivos probados sean los que se despliegan en todas partes |
+O | Porque un pipeline solo puede compilar una vez al día |
+O | Para que cada entorno compile con su propio código |
+O | Para no necesitar pruebas en los stages siguientes |
 
+^learnkit-637834211
 MCQ | ¿Dónde viven los secretos de un pipeline? |
-A | In secret variables or Azure Key Vault |
-O | In the YAML file, encoded in base64 |
-O | In a .env file committed to a private repository |
-O | In the build artifact |
+A | En variables secretas o en Azure Key Vault |
+O | En el archivo YAML, codificados en base64 |
+O | En un archivo .env subido a un repositorio privado |
+O | En el artefacto de la build |
 
+^learnkit-308989763
 MCQ | ¿Cómo exiges que la build pase en las pull requests de Azure Repos? |
-A | With a build validation branch policy |
-O | With a `pr:` trigger in the YAML |
-O | With a `trigger:` entry for the target branch |
-O | With a required tag on the commit |
+A | Con una branch policy de build validation |
+O | Con un trigger `pr:` en el YAML |
+O | Con una entrada `trigger:` para la rama de destino |
+O | Con un tag obligatorio en el commit |
 
+^learnkit-277501278
 MCQ | ¿Cómo se revierte una release? |
-A | Redeploy the previous artifact, with database changes kept backward compatible |
-O | Run `git reset --hard` on the production server |
-O | Delete the pipeline run that deployed it |
-O | Rebuild the old commit by hand on each server |
+A | Volviendo a desplegar el artefacto anterior, con los cambios de base de datos compatibles hacia atrás |
+O | Ejecutando `git reset --hard` en el servidor de producción |
+O | Borrando la ejecución del pipeline que lo desplegó |
+O | Compilando a mano el commit antiguo en cada servidor |
 
+^learnkit-988389911
 MCQ | ¿Dónde se configuran las aprobaciones antes de desplegar en producción? |
-A | On the environment that the deployment job targets |
-O | On the repository settings |
-O | In a variable group description |
-O | In the agent pool |
+A | En el environment al que apunta el deployment job |
+O | En los ajustes del repositorio |
+O | En la descripción de un variable group |
+O | En el agent pool |

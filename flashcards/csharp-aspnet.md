@@ -1,66 +1,77 @@
+^learnkit-119869426
 MCQ | ¿Cuánto vive un servicio scoped? |
-A | One instance per request |
-O | One instance per application |
-O | One instance per resolution |
-O | One instance per user session |
+A | Una instancia por petición |
+O | Una instancia por aplicación |
+O | Una instancia cada vez que se resuelve |
+O | Una instancia por sesión de usuario |
 
+^learnkit-320014916
 MCQ | ¿Por qué un singleton no debe depender de un servicio scoped? |
-A | It would keep that instance for the whole life of the app (captive dependency) |
-O | The container cannot create singletons with parameters |
-O | The scoped service would become transient |
-O | It makes every request create a new singleton |
+A | Porque retendría esa instancia durante toda la vida de la aplicación (captive dependency) |
+O | Porque el contenedor no puede crear singletons con parámetros |
+O | Porque el servicio scoped pasaría a ser transient |
+O | Porque cada petición crearía un singleton nuevo |
 
+^learnkit-602446764
 MCQ | ¿Por qué importa el orden del middleware? |
-A | Each component wraps the next, so what runs first can change or stop what follows |
-O | Middleware runs in alphabetical order unless registered |
-O | Only the last registered middleware receives the request |
-O | The order only affects startup time |
+A | Cada componente envuelve al siguiente, así que el primero puede cambiar o cortar lo que viene después |
+O | El middleware se ejecuta por orden alfabético si no se registra |
+O | Solo el último middleware registrado recibe la petición |
+O | El orden solo afecta al tiempo de arranque |
 
+^learnkit-926620862
 MCQ | ¿Qué aporta `async`/`await` a un servidor web? |
-A | The thread is freed while waiting for I/O and can serve other requests |
-O | Each request runs faster on the CPU |
-O | Every await creates a new dedicated thread |
-O | Database queries run in parallel automatically |
+A | El hilo queda libre mientras espera la E/S y puede atender otras peticiones |
+O | Cada petición usa la CPU más rápido |
+O | Cada await crea un hilo dedicado nuevo |
+O | Las consultas a la base de datos se ejecutan en paralelo solas |
 
+^learnkit-218087803
 MCQ | ¿Por qué evitar `.Result` y `.Wait()`? |
-A | They block the thread and can deadlock |
-O | They discard the exceptions of the task |
-O | They only work inside async methods |
-O | They start the task a second time |
+A | Porque bloquean el hilo y pueden provocar un interbloqueo (deadlock) |
+O | Porque descartan las excepciones de la tarea |
+O | Porque solo funcionan dentro de métodos async |
+O | Porque arrancan la tarea por segunda vez |
 
+^learnkit-637181280
 MCQ | ¿Dónde se ejecuta un filtro sobre un `IQueryable`? |
-A | In the database, translated to SQL |
-O | In memory, after loading every row |
-O | In the browser |
-O | In the database for the first row and in memory for the rest |
+A | En la base de datos, traducido a SQL |
+O | En memoria, después de cargar todas las filas |
+O | En el navegador |
+O | La primera fila en la base de datos y el resto en memoria |
 
+^learnkit-139398930
 MCQ | ¿Qué es el problema N+1 de consultas? |
-A | One query for a list plus one more per row |
-O | A query that returns one row too many |
-O | Running the same query once per user session |
-O | Joining N tables in a single query |
+A | Una consulta para la lista y otra más por cada fila |
+O | Una consulta que devuelve una fila de más |
+O | Repetir la misma consulta en cada sesión de usuario |
+O | Unir N tablas en una sola consulta |
 
+^learnkit-462729478
 MCQ | ¿Cuándo usas `AsNoTracking()`? |
-A | For reads that will not be saved back: less memory and faster |
-O | Before updating entities, to save only changes |
-O | To disable SQL logging |
-O | To stop other transactions from reading the rows |
+A | En lecturas que no se van a guardar: menos memoria y más rapidez |
+O | Antes de actualizar entidades, para guardar solo los cambios |
+O | Para desactivar el log de SQL |
+O | Para que otras transacciones no puedan leer las filas |
 
+^learnkit-668375739
 MCQ | ¿Qué significa el estado 403? |
-A | Authenticated but not allowed |
-O | Not authenticated |
-O | The resource does not exist |
-O | The request body is invalid |
+A | Autenticado, pero sin permiso |
+O | Sin autenticar |
+O | El recurso no existe |
+O | El cuerpo de la petición no es válido |
 
+^learnkit-867436922
 MCQ | ¿Qué métodos HTTP son idempotentes? |
 A | GET |
 A | PUT |
 A | DELETE |
 O | POST |
-O | PATCH (guaranteed) |
+O | PATCH (siempre) |
 
+^learnkit-892203113
 MCQ | ¿Por qué devolver DTOs en lugar de entidades? |
-A | To avoid over-posting and leaked columns, and keep the API stable |
-O | Because entities cannot be serialized to JSON |
-O | To make the database queries transactional |
-O | So the client can change the schema |
+A | Para evitar el over-posting y la fuga de columnas, y mantener estable la API |
+O | Porque las entidades no se pueden serializar a JSON |
+O | Para que las consultas sean transaccionales |
+O | Para que el cliente pueda cambiar el esquema |

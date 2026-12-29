@@ -1,42 +1,49 @@
+^learnkit-959205298
 MCQ | ¿Qué es continuous delivery? |
-A | Every change is ready to deploy, and a person decides |
-O | Every green change is released automatically |
-O | Code is merged once per release |
-O | Builds are delivered to testers by email |
+A | Cada cambio queda listo para desplegar y una persona decide |
+O | Cada cambio que pasa las pruebas se publica automáticamente |
+O | El código se fusiona una vez por release |
+O | Las builds se envían por correo a quienes prueban |
 
+^learnkit-761791739
 MCQ | ¿Cuáles de estas afirmaciones sobre stages, jobs y steps son ciertas? |
-A | Stages are phases |
-A | Each job runs on one agent |
-A | Steps run in order inside a job |
-O | Each step runs on a different agent |
-O | A job contains several stages |
+A | Los stages son fases |
+A | Cada job corre en un agente |
+A | Los steps se ejecutan en orden dentro del job |
+O | Cada step corre en un agente distinto |
+O | Un job contiene varios stages |
 
+^learnkit-332899120
 MCQ | ¿Por qué compilar una vez y desplegar el mismo artefacto? |
-A | What was tested is exactly what reaches production |
-O | It is the only way to use Git tags |
-O | It removes the need for environment configuration |
-O | So production can rebuild it with optimizations |
+A | Porque lo probado es exactamente lo que llega a producción |
+O | Porque es la única forma de usar tags de Git |
+O | Porque elimina la configuración de entornos |
+O | Para que producción lo recompile con optimizaciones |
 
+^learnkit-375655522
 MCQ | ¿Dónde no deben estar nunca los secretos de un pipeline? |
-A | In the YAML or the repository |
-O | In secret variables |
-O | In a key vault |
-O | In the secret store of the platform |
+A | En el YAML o en el repositorio |
+O | En variables secretas |
+O | En un key vault |
+O | En el almacén de secretos de la plataforma |
 
+^learnkit-699054703
 MCQ | ¿Qué es una branch policy? |
-A | Rules to merge into a branch: reviewers, passing build, resolved comments |
-O | A naming convention for branches |
-O | The schedule for deleting old branches |
-O | A file that tells Git which files to ignore |
+A | Reglas para fusionar en una rama: revisores, build en verde y comentarios resueltos |
+O | Una convención para nombrar ramas |
+O | El calendario para borrar ramas antiguas |
+O | Un archivo que dice a Git qué ignorar |
 
+^learnkit-137538886
 MCQ | ¿Qué hace `git rebase`? |
-A | Replays your commits on top of another base |
-O | Joins two histories with a merge commit |
-O | Adds a commit that undoes another |
-O | Deletes the commits that were already pushed |
+A | Reaplica tus commits sobre otra base |
+O | Une dos historias con un merge commit |
+O | Añade un commit que deshace otro |
+O | Borra los commits que ya se habían subido |
 
+^learnkit-927198247
 MCQ | ¿Qué comando deshace con seguridad un commit ya compartido? |
 A | `git revert` |
 O | `git reset --hard` |
-O | `git rebase -i` and drop it |
+O | `git rebase -i` y descartarlo |
 O | `git push --force` |
