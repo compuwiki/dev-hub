@@ -1,15 +1,42 @@
-#flashcards/devops
+MCQ | What is continuous delivery? |
+A | Every change is ready to deploy, and a person decides |
+O | Every green change is released automatically |
+O | Code is merged once per release |
+O | Builds are delivered to testers by email |
 
-Continuous delivery or continuous deployment?::Delivery: every change is ready to deploy, a person decides. Deployment: every green change is released.
+MCQ | Which are true about stages, jobs and steps? |
+A | Stages are phases |
+A | Each job runs on one agent |
+A | Steps run in order inside a job |
+O | Each step runs on a different agent |
+O | A job contains several stages |
 
-What are stages, jobs and steps?::Stages are phases, each job runs on one agent, steps run in order inside a job.
+MCQ | Why build once and deploy the same artifact? |
+A | What was tested is exactly what reaches production |
+O | It is the only way to use Git tags |
+O | It removes the need for environment configuration |
+O | So production can rebuild it with optimizations |
 
-Why build once and deploy the same artifact?::What was tested is exactly what reaches production.
+MCQ | Where should pipeline secrets never be? |
+A | In the YAML or the repository |
+O | In secret variables |
+O | In a key vault |
+O | In the secret store of the platform |
 
-Where do pipeline secrets live?::Secret variables or a key vault, never in the YAML or the repository.
+MCQ | What is a branch policy? |
+A | Rules to merge into a branch: reviewers, passing build, resolved comments |
+O | A naming convention for branches |
+O | The schedule for deleting old branches |
+O | A file that tells Git which files to ignore |
 
-What is a branch policy?::Rules to merge into a branch: reviewers, passing build, resolved comments, linked work item.
+MCQ | What does `git rebase` do? |
+A | Replays your commits on top of another base |
+O | Joins two histories with a merge commit |
+O | Adds a commit that undoes another |
+O | Deletes the commits that were already pushed |
 
-`git merge` or `git rebase`?::Merge keeps both histories and adds a merge commit; rebase replays your commits on top. Do not rebase shared history.
-
-`git revert` or `git reset`?::Revert adds a commit that undoes another (safe when shared); reset moves the branch pointer (rewrites history).
+MCQ | Which command safely undoes a commit that is already shared? |
+A | `git revert` |
+O | `git reset --hard` |
+O | `git rebase -i` and drop it |
+O | `git push --force` |

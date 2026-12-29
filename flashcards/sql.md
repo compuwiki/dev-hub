@@ -1,11 +1,29 @@
-#flashcards/sql
+MCQ | What does `HAVING` filter? |
+A | Groups, after grouping |
+O | Rows, before grouping |
+O | Columns in the select list |
+O | Tables in a join |
 
-`WHERE` or `HAVING`?::`WHERE` filters rows before grouping; `HAVING` filters groups.
+MCQ | What does a `LEFT JOIN` return? |
+A | Every row of the left table, with NULL where there is no match |
+O | Only the rows that match in both tables |
+O | Every row of the right table |
+O | Every combination of rows from both tables |
 
-`INNER JOIN` or `LEFT JOIN`?::Inner: only matches. Left: every row of the left table, with NULL where there is no match.
+MCQ | What does an index cost? |
+A | Slower writes and more space |
+O | Slower reads and more space |
+O | Nothing: it only speeds things up |
+O | It locks the table for every read |
 
-What does an index cost?::Faster reads, slower writes and more space.
+MCQ | What does ACID mean? |
+A | Atomicity, consistency, isolation, durability |
+O | Availability, consistency, integrity, durability |
+O | Atomicity, concurrency, indexing, distribution |
+O | Access, control, identity, data |
 
-What does ACID mean?::Atomicity, consistency, isolation, durability.
-
-How do you prevent SQL injection?::Parameterized queries; never concatenate input into SQL.
+MCQ | How do you prevent SQL injection? |
+A | With parameterized queries |
+O | By concatenating input after removing quotes |
+O | By hiding the error messages |
+O | By validating input only in the browser |

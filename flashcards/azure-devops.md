@@ -1,19 +1,53 @@
-#flashcards/azure
+MCQ | Which are the five Azure DevOps services? |
+A | Boards, Repos, Pipelines, Artifacts and Test Plans |
+O | Boards, Repos, Actions, Packages and Wiki |
+O | Boards, Git, Jenkins, Artifacts and Monitor |
+O | Repos, Pipelines, Key Vault, App Service and Test Plans |
 
-What are the five Azure DevOps services?::Boards, Repos, Pipelines, Artifacts and Test Plans.
+MCQ | What is the hierarchy in Azure DevOps? |
+A | Organization, then project, then repositories, pipelines and boards |
+O | Project, then organization, then repositories |
+O | Subscription, then resource group, then repository |
+O | Repository, then project, then organization |
 
-What is the hierarchy in Azure DevOps?::Organization, then project, then repositories, pipelines and boards.
+MCQ | Stage, job and step: how do they relate? |
+A | Stages are phases, each job runs on one agent, steps run in order inside a job |
+O | Jobs contain stages, and each step runs on its own agent |
+O | Steps are phases, stages run on agents, jobs are commands |
+O | Each stage runs on one agent and its jobs share the disk |
 
-Stage, job and step: how do they relate?::Stages are phases, each job runs on one agent, and steps run in order inside a job.
+MCQ | What is continuous deployment? |
+A | Every green change is released automatically |
+O | Every change is built and tested, nothing more |
+O | Every change is ready to deploy, and a person decides when |
+O | The team deploys on a fixed weekly schedule |
 
-CI, continuous delivery or continuous deployment?::CI builds and tests every change; delivery keeps it ready to deploy with a manual step; deployment releases every green change.
+MCQ | Why build once and pass an artifact between stages? |
+A | So the files that were tested are the ones deployed everywhere |
+O | Because a pipeline can only run one build per day |
+O | So each environment can compile with its own code |
+O | To avoid needing tests in later stages |
 
-Why build once and pass an artifact between stages?::So the same files that were tested are the ones deployed everywhere.
+MCQ | Where do pipeline secrets live? |
+A | In secret variables or Azure Key Vault |
+O | In the YAML file, encoded in base64 |
+O | In a .env file committed to a private repository |
+O | In the build artifact |
 
-Where do pipeline secrets live?::In secret variables or Azure Key Vault, never in the YAML or the repository.
+MCQ | How do you require a passing build on pull requests in Azure Repos? |
+A | With a build validation branch policy |
+O | With a `pr:` trigger in the YAML |
+O | With a `trigger:` entry for the target branch |
+O | With a required tag on the commit |
 
-How do you require a passing build on pull requests in Azure Repos?::With a build validation branch policy; the `pr:` key in the YAML is ignored there.
+MCQ | How do you roll back a release? |
+A | Redeploy the previous artifact, with database changes kept backward compatible |
+O | Run `git reset --hard` on the production server |
+O | Delete the pipeline run that deployed it |
+O | Rebuild the old commit by hand on each server |
 
-How do you roll back a release?::Redeploy the previous artifact, keeping database changes backward compatible.
-
-Where do you set approvals before a production deploy?::On the environment that the deployment job targets.
+MCQ | Where do you set approvals before a production deploy? |
+A | On the environment that the deployment job targets |
+O | On the repository settings |
+O | In a variable group description |
+O | In the agent pool |

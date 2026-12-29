@@ -1,18 +1,16 @@
 # Flashcards
 
-Plain Markdown in the syntax of the [Obsidian Spaced Repetition](https://github.com/st3v3nmw/obsidian-spaced-repetition) plugin.
+Multiple-choice questions for the [LearnKit](https://github.com/ctrlaltwill/LearnKit) Obsidian plugin.
 
-- `Question::Answer` on one line: a card.
-- A `?` line between question and answer: a multi-line card (a blank line ends it).
-- `#flashcards/<topic>` at the top of a file: its deck.
+```text
+MCQ | Question |
+A | Correct answer |
+O | Wrong answer |
+```
 
-**Review**
+Several `A |` lines make a question with more than one correct answer. Options are shuffled on review.
 
-- **Obsidian** (desktop and phone): open this repository as a vault and install *Spaced Repetition*.
-- **VS Code:** [Spaced Repetition](https://marketplace.visualstudio.com/items?itemName=RongBaichuan.vscode-spaced-repetition),
-  a new third-party extension that reads the same syntax.
+**Review:** open this repository as a vault, enable *LearnKit*, sync the flashcards and start a study session.
 
-Reviewing writes scheduling comments (`<!--SR:…-->`) into the files: commit them to keep progress
-between machines, or discard them.
-
-One card, one idea. Add a card when something did not come to mind.
+LearnKit keeps the review schedule in its own plugin folder (`.obsidian/`), which git ignores, and may add
+an ID line above each card. One question, one idea.

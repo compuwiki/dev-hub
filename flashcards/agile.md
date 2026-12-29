@@ -1,17 +1,32 @@
-#flashcards/agile
+MCQ | What is agile? |
+A | A set of values and principles: small increments, early feedback, adaptation |
+O | A project management method with fixed roles and events |
+O | A tool for tracking tasks on a board |
+O | A way of working without any planning or documentation |
 
-What is agile?::A set of values and principles: deliver in small increments, get feedback early, adapt. It is not a method.
+MCQ | Scrum or Kanban: the key difference? |
+A | Scrum uses fixed sprints; Kanban limits work in progress in a continuous flow |
+O | Scrum has no backlog; Kanban requires one |
+O | Kanban uses fixed sprints; Scrum is a continuous flow |
+O | Scrum is for operations; Kanban is only for new products |
 
-Scrum or Kanban: the key difference?::Scrum organizes time in fixed sprints; Kanban limits work in progress in a continuous flow.
+MCQ | Which are the Scrum accountabilities? |
+A | Product Owner |
+A | Scrum Master |
+A | Developers |
+O | Project Manager |
+O | Tech Lead |
 
-Scrum accountabilities
-?
-Product Owner: what to build and in which order.
-Scrum Master: that Scrum works and obstacles are removed.
-Developers: build the increment.
+MCQ | Which of these are Scrum events? |
+A | Sprint Planning |
+A | Daily Scrum |
+A | Sprint Review |
+A | Sprint Retrospective |
+O | Backlog freeze |
+O | Release sign-off |
 
-Scrum events
-?
-Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective.
-
-What is a WIP limit for?::To finish before starting: it exposes bottlenecks and shortens the time each task takes.
+MCQ | What is a WIP limit for? |
+A | To finish before starting: it exposes bottlenecks and shortens cycle time |
+O | To cap the hours each person works in a day |
+O | To limit how many items the backlog can hold |
+O | To make sure everyone always has a task to start |
