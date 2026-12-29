@@ -1,6 +1,6 @@
 # Flashcards
 
-Multiple-choice questions in Spanish (technical terms in English) for the [LearnKit](https://github.com/ctrlaltwill/LearnKit) Obsidian plugin.
+Multiple-choice questions in two separate decks with the same questions: `es/` (Spanish) and `en/` (English, to practise it) for the [LearnKit](https://github.com/ctrlaltwill/LearnKit) Obsidian plugin.
 
 ```text
 MCQ | Question |
