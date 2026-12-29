@@ -53,3 +53,6 @@ target/
 
 # Obsidian vault settings and plugins (local)
 .obsidian/
+
+# True Recall (Obsidian): local review database
+.true-recall/
